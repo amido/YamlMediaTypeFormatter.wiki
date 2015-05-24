@@ -17,5 +17,5 @@
 
 # External
 
- - [AppVeyor](https://ci.appveyor.com/project/richard-slater/)
+ - [AppVeyor](https://ci.appveyor.com/project/richard-slater/yamlmediatypeformatter)
  - [GitHub](https://github.com/amido/YamlMediaTypeFormatter)
