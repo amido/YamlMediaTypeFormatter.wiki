@@ -1,3 +1,5 @@
+[Home](Home)
+
 # Installation
 
  - [NuGet Installation](NuGet-Installation)
@@ -12,3 +14,8 @@
 
  - [Questions](Questions-about-YamlMediaTypeFormatter)
  - [Contributions](Contributions)
+
+# External
+
+ - [AppVeyor](https://ci.appveyor.com/project/richard-slater/)
+ - [GitHub](https://github.com/amido/YamlMediaTypeFormatter)
